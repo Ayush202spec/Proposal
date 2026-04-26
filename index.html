@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Just One Question 💖</title>
+<style>
+body{
+text-align:center;
+font-family:Arial;
+background:#ffe6f0;
+margin-top:100px;
+overflow:hidden;
+}
+button{
+padding:12px 25px;
+font-size:18px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+margin:10px;
+}
+#yes{background:green;color:white;}
+#no{background:red;color:white;position:absolute;}
+</style>
+</head>
+<body>
+
+<h1>Will you be mine? 💕</h1>
+
+<button onclick="yesClick()" id="yes">YES</button>
+<button id="no" onmouseover="moveNo()" ontouchstart="moveNo()">NO</button>
+
+<script>
+function moveNo(){
+let x=Math.random()*(window.innerWidth-120);
+let y=Math.random()*(window.innerHeight-60);
+let b=document.getElementById("no");
+b.style.left=x+"px";
+b.style.top=y+"px";
+}
+
+function yesClick(){
+document.body.innerHTML=
+"<h1>YAYYYY!! 💖🥰</h1><p>You made my day 💕<br>Thank you for saying YES 🌸</p>";
+}
+</script>
+
+</body>
+</html>
